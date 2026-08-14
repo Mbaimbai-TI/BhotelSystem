@@ -1,0 +1,2 @@
+Fri Aug 07 19:55:50 SAST 2026 : Could not listen on port 1527 on host localhost:
+ java.net.BindException: Address already in use
